@@ -17,8 +17,7 @@ file reports, add them as a collaborator with at least Triage access.
 
 ## What a report contains
 
-- Launcher version, build, OS and architecture.
-- The selected instance's name, Minecraft version and loader, when one is open.
+- Launcher version, revision, OS and architecture.
 - The last lines of `launcher.log`, with the user's home folder replaced by `~`.
 
 Reports never include account tokens, passwords or the contents of the user's worlds.
